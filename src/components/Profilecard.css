@@ -1,0 +1,54 @@
+body {
+  background-color: #fff;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profille-card {
+  width: 380px;
+  background-color: black;
+  padding: 40px 35px;
+  border-radius: 22px;
+  text-align: center;
+  color: #fff;
+  border: 2px solid black;
+  margin: 20px 10px;
+  box-shadow: 10px 10px 30px blue;
+}
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 25px;
+}
+.name {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.title {
+  font-size: 20px;
+  font-weight: 400;
+  color: #3fa9f5;
+  margin-bottom: 25px;
+}
+.bio {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+.socia-links {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+.socia-links a {
+  color: #3fa9f5;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
